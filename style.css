@@ -1270,162 +1270,90 @@ h1 {
    KEUZES
 ========================= */
 
-.contact-options {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  .contact-form {
+      width: 100%;
+      max-width: 700px;
+      margin: 30px auto 0;
+      text-align: left;
+    }
 
-  gap: 9px;
+    .form-group {
+      margin-bottom: 20px;
+    }
 
-  margin-bottom: 35px;
-}
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      font-size: 14px;
+    }
 
-.contact-option {
-  padding: 10px 18px;
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      background: #fff;
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
 
-  border: 1px solid var(--line);
-  border-radius: 30px;
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #d76baf;
+      box-shadow: 0 0 0 3px rgba(215,107,175,0.12);
+    }
 
-  background: white;
+    .form-group textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
 
-  color: var(--black);
+    .form-submit {
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 16px;
+    }
 
-  font-family: var(--font-body);
-  font-size: 0.95rem;
+    .form-message {
+      margin-top: 15px;
+      font-size: 14px;
+      text-align: center;
+    }
 
-  cursor: pointer;
+    .form-message.success {
+      color: #25834b;
+    }
 
-  transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
-}
+    .form-message.error {
+      color: #c0392b;
+    }
 
-.contact-option:hover {
-  transform: translateY(-2px);
-}
+    .contact-email {
+      margin-top: 25px;
+    }
 
-.contact-option.active {
-  border-color: var(--black);
+    .mail-button {
+        background-color: #d82f70;
+        color: white;
+        font-weight: bold;
+        border-radius: 20px;
+        padding: 20px;
+    }
 
-  background: var(--black);
-
-  color: white;
-}
-
-
-/* =========================
-   MAIL BUTTON
-========================= */
-
-.mail-button {
-  display: inline-flex;
-
-  min-height: 70px;
-
-  align-items: center;
-  justify-content: center;
-
-  padding: 0 38px;
-
-  border-radius: 10px;
-
-  background: var(--pink);
-
-  color: white;
-
-  font-family: var(--font-title);
-  font-size: 1.35rem;
-  font-weight: 700;
-
-  box-shadow:
-    0 10px 25px rgba(217, 47, 104, 0.2);
-
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
-}
-
-.mail-button:hover {
-  transform: translateY(-4px);
-
-  box-shadow:
-    0 15px 30px rgba(217, 47, 104, 0.25);
-}
-
-
-/* =========================
-   EMAIL
-========================= */
-
-.contact-email {
-  margin: 25px 0 0;
-
-  color: var(--grey);
-
-  font-size: 1rem;
-}
-
-.contact-email span {
-  margin: 0 5px;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
-
-@media (max-width: 800px) {
-
-  .contact-section {
-    padding-top: 35px;
-  }
-
-  .contact-card {
-    min-height: 600px;
-
-    padding: 60px 20px;
-  }
-
-  .contact-card h1 {
-    font-size: 4rem;
-  }
-
-  .contact-intro {
-    font-size: 1rem;
-  }
-
-  .contact-options {
-    max-width: 400px;
-  }
-
-}
-
-@media (max-width: 500px) {
-
-  .contact-card h1 {
-    font-size: 3.3rem;
-  }
-
-  .contact-options {
-    gap: 7px;
-  }
-
-  .contact-option {
-    font-size: 0.85rem;
-    padding: 9px 13px;
-  }
-
-  .mail-button {
-    min-height: 60px;
-    font-size: 1.15rem;
-  }
-
-  .contact-email {
-    font-size: 0.85rem;
-  }
-
-}
+    @media (max-width: 600px) {
+      .contact-form {
+        margin-top: 25px;
+      }
+    }
 
 /* =========================
    JAZZZOLDER CASE STUDY
