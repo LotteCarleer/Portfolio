@@ -3570,3 +3570,28 @@ h1 {
   }
 
 }
+
+/* =========================
+   VOLLEDIG KLIKBARE PROJECTKAARTEN
+========================= */
+
+.project-card {
+  position: relative;
+}
+
+/* De link in de kaart wordt onzichtbaar uitgerekt over de hele kaart */
+.project-info a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.project-card:hover {
+  cursor: pointer;
+}
+
+/* Zichtbare rand rond de hele kaart bij toetsenbordnavigatie (Tab) */
+.project-card:focus-within {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
